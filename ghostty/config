@@ -1,0 +1,6 @@
+font-size = 26
+font-family = "JetBrains Mono"
+
+theme = light:neon-day,dark:neon-night
+
+adjust-cursor-thickness = 4
